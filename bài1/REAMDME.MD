@@ -1,53 +1,56 @@
-BÀI TẬP: CÀI ĐẶT NODE.JS LTS
-1. Giới thiệu
+BÀI TẬP: CÀI ĐẶT VÀ LÀM QUEN VỚI NODE.JS
+1. Mục tiêu
+Cài đặt Node.js phiên bản LTS.
+Kiểm tra phiên bản Node.js và npm.
+Tạo và chạy chương trình JavaScript đầu tiên bằng Node.js.
+2. Cài đặt Node.js
+Truy cập trang web: https://nodejs.org/
+Tải và cài đặt phiên bản Node.js LTS.
+Hoàn tất quá trình cài đặt và mở Terminal (CMD).
+3. Kiểm tra phiên bản
 
-Cài đặt Node.js LTS, kiểm tra phiên bản Node.js và npm, tạo và chạy file hello.js.
-
-2. Cấu trúc thư mục
-text
-Bai1/
-├── hello.js
-├── README.md
-└── images/
-    ├── version.png
-    └── hello.png
-
-3. Lệnh chạy
-
-Kiểm tra Node.js:
+Sử dụng các lệnh sau:
 
 bash
 node -v
-
-
-Kiểm tra npm:
-
-bash
 npm -v
 
 
-Chạy chương trình:
+Kết quả:
+
+text
+v22.14.0
+10.9.2
+
+
+Kết quả cho thấy Node.js và npm đã được cài đặt thành công.
+
+4. Tạo và chạy file hello.js
+
+Tạo file hello.js với nội dung:
+
+javascript
+console.log("Hello, World!");
+console.log("Xin chào, Node.js!");
+
+
+Chạy chương trình bằng lệnh:
 
 bash
 node hello.js
 
-4. Kết quả thực hiện
 
-Chương trình hiển thị:
+Kết quả hiển thị:
 
 text
 Hello, Node.js!
 Node.js đã hoạt động thành công!
 
-5. Hình ảnh minh chứng
-Ảnh 1: Kiểm tra phiên bản Node.js và npm
+5. Mô tả kết quả
+Đã cài đặt thành công Node.js phiên bản LTS.
+Lệnh node -v hiển thị phiên bản Node.js.
+Lệnh npm -v hiển thị phiên bản npm.
+Đã tạo thành công file hello.js.
+Chương trình chạy thành công và hiển thị nội dung ra Terminal.
 
-!Kiểm tra phiên bản
-
-Ảnh 2: Chạy chương trình hello.js
-
-!Kết quả chạy chương trình
-
-6. Kết luận
-
-Đã cài đặt thành công Node.js LTS, kiểm tra phiên bản Node.js và npm, tạo và chạy thành công file hello.js.
+Qua bài tập, em đã biết cách cài đặt Node.js, sử dụng npm và thực thi chương trình JavaScript bằng môi trường Node.js.
